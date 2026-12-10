@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "tsc && vite build",
     "preview": "vite preview",
-    "test": "node --experimental-strip-types --test tests/*.test.ts"
+    "test": "node --import ./tests/resolve-ts.mjs --experimental-strip-types --test tests/*.test.ts"
   },
   "dependencies": {
     "@codemirror/commands": "^6.6.2",
