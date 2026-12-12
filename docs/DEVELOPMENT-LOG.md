@@ -35,3 +35,11 @@ Repository checked: `finnastle-lab/un-write`; default branch `main`, baseline co
 
 ### Next actionable task
 Review dependency audit findings and expand browser-level regression coverage. Then implement non-destructive editor proposals and protected spans on a separate development branch; keep the default branch unchanged.
+
+## 2026-12-12 · Session 02 · Pause and handoff
+
+- Verified draft PR #2 remains open and unmerged; CI at `54b723126dec4a294624822893131d7003076b8f` completed successfully ([run](https://github.com/finnastle-lab/un-write/actions/runs/48472528070)).
+- Recorded the approved six-component minimum interface in SCOPE-v4.md (commit `4ec42b5d0190a1a99530a76c51242c998ffed4b7`).
+- Created RESTART-HANDOFF.md with reproducible setup, ordered work and release gates (commit `39f998de36893876a5f137d4341025a26d1ce33e`).
+- Documentation-only checkpoint; no new product code, dependency changes, merge or deployment. CI for the documentation commits not yet verified at logging time.
+- Remaining: investigate audit findings, browser tests, proposal architecture, modes, optional model assistance and Provenance Lab separation. Resume from RESTART-HANDOFF.md after the higher-priority project.
