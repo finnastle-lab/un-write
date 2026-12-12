@@ -30,6 +30,19 @@ Retain the existing `src/watermark.ts`, stylometric attribution and illustrative
 
 Preserve the existing CodeMirror editor, FA design identity (sun signature, filmic spine, Instrument Serif / InterFA / Cousine), light/dark theme, hand-authored notes, accessible highlights, score explainability and existing page capability until replacements pass regression tests. Avoid feature bloat and unsupported certainty.
 
+## Approved minimum interface (12 December 2026)
+
+One writing surface, two editorial lenses. Retain the existing editor and FA visual identity; no redesign is required for the first prototype.
+
+- Editor: paste, write, select and revise.
+- Mode selector: Un-write / Cut through.
+- One primary action: Review text.
+- Inline suggestions: proposed change, brief editorial rationale, accept or reject.
+- Observations: build on existing detection feedback; distinguish observations from authorship claims.
+- Document controls: original/revised, undo and copy. Consolidate these where practical rather than adding duplicate controls.
+
+Protected spans, privacy safeguards and validation belong behind the interface wherever possible. Add a visible control only when it improves writer agency or is required for informed consent. Keep the Provenance Lab separate. No intensity sliders, tone menus, alternative-rewrite galleries, provider dashboards, new numerical quality scores, complex version histories or mandatory side-by-side views in the first prototype. Exact component placement is not approved; earlier wireframes were illustrative.
+
 ## Release gates
 
 - Capture and version a baseline of the current app before rewriting it.
